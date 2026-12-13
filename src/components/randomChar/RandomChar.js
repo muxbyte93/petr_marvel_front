@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 import useMarvelService from "../../services/MarvelService";
 import setContent from "../../utils/setContent";
@@ -8,20 +8,15 @@ import mjolnir from "../../resources/img/mjolnir.png";
 
 const RandomChar = () => {
   const [char, setChar] = useState(null);
-  const { getCharacter, clearError, process, setProcess } = useMarvelService();
+  const { getRandomCharacter, clearError, process, setProcess } = useMarvelService();
 
-  const onCharLoaded = (char) => {
-    setChar(char);
-  };
-
-  const updateChar = () => {
+  const updateChar = useCallback(() => {
     clearError();
-    const id = Math.floor(Math.random() * (1011400 - 1011000) + 1011000);
-
-    getCharacter(id)
-      .then(onCharLoaded)
-      .then(() => setProcess("confirmed"));
-  };
+    getRandomCharacter()
+      .then(setChar)
+      .then(() => setProcess("confirmed"))
+      .catch(() => setProcess("error"));
+  }, [clearError, getRandomCharacter, setProcess]);
 
   useEffect(() => {
     updateChar();
@@ -29,7 +24,7 @@ const RandomChar = () => {
     return () => {
       clearInterval(timerId);
     };
-  }, []);
+  }, [updateChar]);
 
   return (
     <div className="randomchar">

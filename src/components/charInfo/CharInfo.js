@@ -25,7 +25,8 @@ const CharInfo = (props) => {
     clearError();
     getCharacter(charId)
       .then(onCharLoaded)
-      .then(() => setProcess("confirmed"));
+      .then(() => setProcess("confirmed"))
+      .catch(() => setProcess("error"));
   };
 
   const onCharLoaded = (char) => {

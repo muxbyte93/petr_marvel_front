@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 
 import AppHeader from "../appHeader/AppHeader";
 import Spinner from "../spinner/Spinner";
+import { isDemoMode } from "../../services/MarvelService";
 
 const Page404 = lazy(() => import("../pages/404"));
 const MainPage = lazy(() => import("../pages/MainPage"));
@@ -20,6 +21,11 @@ const App = () => {
     <Router>
       <div className="app">
         <AppHeader />
+        {isDemoMode && (
+          <p role="status" style={{padding: "12px", background: "#f1f3f5", color: "#252b32", textAlign: "center"}}>
+            Offline portfolio demo — sample records and original placeholder illustrations
+          </p>
+        )}
         <main>
           <Suspense fallback={<Spinner />}>
             <Routes>

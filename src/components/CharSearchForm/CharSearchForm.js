@@ -27,7 +27,8 @@ const CharSearchForm = () => {
 
     getCharacterByName(name)
       .then(onCharLoaded)
-      .then(() => setProcess("confirmed"));
+      .then(() => setProcess("confirmed"))
+      .catch(() => setProcess("error"));
   };
 
   const errorMessage =

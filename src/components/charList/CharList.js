@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useMemo } from "react";
+import { useState, useEffect, useRef } from "react";
 import PropTypes from "prop-types";
 import { CSSTransition, TransitionGroup } from "react-transition-group";
 
@@ -45,7 +45,8 @@ const CharList = (props) => {
     initial ? setnewItemLoading(false) : setnewItemLoading(true);
     getAllCharacters(offset)
       .then(onCharListLoaded)
-      .then(() => setProcess("confirmed"));
+      .then(() => setProcess("confirmed"))
+      .catch(() => setProcess("error"));
   };
 
   const onCharListLoaded = async (newCharList) => {
@@ -110,10 +111,7 @@ const CharList = (props) => {
     );
   }
 
-  const elements = useMemo(() => {
-    return setContent(process, () => renderItems(charList), newItemLoading);
-    // eslint-disable-next-line
-  }, [process]);
+  const elements = setContent(process, () => renderItems(charList), newItemLoading);
   return (
     <div className="char__list">
       {elements}

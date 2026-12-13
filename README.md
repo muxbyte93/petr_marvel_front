@@ -1,3 +1,21 @@
+# Marvel frontend — offline portfolio demo
+
+An educational React application demonstrating lists, pagination, search, random selection and detail routes. The default demo is self-contained: it uses local JSON (12 characters and 10 illustrative comic entries) and original typographic SVG placeholders. The sample issues, descriptions and values are illustrative, not an official Marvel catalogue. No API credentials, network requests to the Marvel API, or backend are needed in demo mode.
+
+## Run locally
+
+    npm ci --legacy-peer-deps
+    npm start
+
+## Verify
+
+    npm test -- --watchAll=false --runInBand
+    npm run build
+
+The optional historical API mode is enabled only by providing your own public key in REACT_APP_MARVEL_PUBLIC_KEY. That old service may not be available. Never put a private API signing key into a browser bundle.
+
+## Original project documentation
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

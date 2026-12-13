@@ -26,12 +26,14 @@ const SinglePage = ({ Component, dataType }) => {
       case "comic":
         getComic(id)
           .then(onDataLoaded)
-          .then(() => setProcess("confirmed"));
+          .then(() => setProcess("confirmed"))
+          .catch(() => setProcess("error"));
         break;
       case "character":
         getCharacter(id)
           .then(onDataLoaded)
-          .then(() => setProcess("confirmed"));
+          .then(() => setProcess("confirmed"))
+          .catch(() => setProcess("error"));
         break;
       default:
         throw new Error();

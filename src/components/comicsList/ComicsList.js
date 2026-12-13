@@ -55,7 +55,8 @@ const ComicsList = (props) => {
     setNewItemLoading(!initial);
     getAllComics(offset)
       .then(onComicsListLoaded)
-      .then(() => setProcess("confirmed"));
+      .then(() => setProcess("confirmed"))
+      .catch(() => setProcess("error"));
   };
   // Этот метод создан для оптимизации,
   // чтобы не помещать такую конструкцию в метод render

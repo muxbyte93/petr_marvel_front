@@ -1,0 +1,274 @@
+{
+  "characters": [
+    {
+      "id": 1001,
+      "name": "Spider-Man",
+      "description": "A quick-thinking hero balancing everyday responsibilities with extraordinary adventures.",
+      "thumbnail": "demo/character-1.svg",
+      "comics": [
+        {
+          "name": "Demo: Teamwork"
+        },
+        {
+          "name": "Demo: The Workshop"
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "name": "Iron Man",
+      "description": "An inventive engineer who builds advanced armored suits.",
+      "thumbnail": "demo/character-2.svg",
+      "comics": [
+        {
+          "name": "Demo: The Workshop"
+        },
+        {
+          "name": "Demo: Across Realms"
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "name": "Thor",
+      "description": "A thunder-wielding protector whose adventures connect Earth and Asgard.",
+      "thumbnail": "demo/character-3.svg",
+      "comics": [
+        {
+          "name": "Demo: Across Realms"
+        },
+        {
+          "name": "Demo: The Shield"
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "name": "Captain America",
+      "description": "A principled leader who relies on courage, teamwork and a shield.",
+      "thumbnail": "demo/character-4.svg",
+      "comics": [
+        {
+          "name": "Demo: The Shield"
+        },
+        {
+          "name": "Demo: Hidden Signal"
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "name": "Black Widow",
+      "description": "A resourceful operative skilled in strategy and close-quarters combat.",
+      "thumbnail": "demo/character-5.svg",
+      "comics": [
+        {
+          "name": "Demo: Hidden Signal"
+        },
+        {
+          "name": "Demo: Unexpected Strength"
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "name": "Hulk",
+      "description": "A scientist whose transformation gives him extraordinary strength.",
+      "thumbnail": "demo/character-6.svg",
+      "comics": [
+        {
+          "name": "Demo: Unexpected Strength"
+        },
+        {
+          "name": "Demo: Beyond the Door"
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "name": "Doctor Strange",
+      "description": "A former surgeon who studies mystic arts and protects reality.",
+      "thumbnail": "demo/character-7.svg",
+      "comics": [
+        {
+          "name": "Demo: Beyond the Door"
+        },
+        {
+          "name": "Demo: Guardians of Tomorrow"
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "name": "Black Panther",
+      "description": "A protector of Wakanda who combines leadership and advanced technology.",
+      "thumbnail": "demo/character-8.svg",
+      "comics": [
+        {
+          "name": "Demo: Guardians of Tomorrow"
+        },
+        {
+          "name": "Demo: Small but Mighty"
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "name": "Wasp",
+      "description": "An agile hero associated with shrinking technology and flight.",
+      "thumbnail": "demo/character-9.svg",
+      "comics": [
+        {
+          "name": "Demo: Small but Mighty"
+        },
+        {
+          "name": "Demo: New Perspectives"
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "name": "Vision",
+      "description": "An artificial being exploring identity and compassion.",
+      "thumbnail": "demo/character-10.svg",
+      "comics": [
+        {
+          "name": "Demo: New Perspectives"
+        },
+        {
+          "name": "Demo: Teamwork"
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "name": "Hawkeye",
+      "description": "A highly skilled archer who brings precision to the team.",
+      "thumbnail": "demo/character-11.svg",
+      "comics": [
+        {
+          "name": "Demo: Teamwork"
+        },
+        {
+          "name": "Demo: The Workshop"
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "name": "Scarlet Witch",
+      "description": "A powerful character associated with magic and shifting reality.",
+      "thumbnail": "demo/character-12.svg",
+      "comics": [
+        {
+          "name": "Demo: The Workshop"
+        },
+        {
+          "name": "Demo: Across Realms"
+        }
+      ]
+    }
+  ],
+  "comics": [
+    {
+      "id": 2001,
+      "title": "Demo: Teamwork",
+      "name": "Demo: Teamwork",
+      "description": "A sample adventure about heroes cooperating on a rescue.",
+      "pageCount": "20 p.",
+      "thumbnail": "demo/comic-1.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    },
+    {
+      "id": 2002,
+      "title": "Demo: The Workshop",
+      "name": "Demo: The Workshop",
+      "description": "An illustrative story centered on invention and experimentation.",
+      "pageCount": "21 p.",
+      "thumbnail": "demo/comic-2.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    },
+    {
+      "id": 2003,
+      "title": "Demo: Across Realms",
+      "name": "Demo: Across Realms",
+      "description": "A fictional sample journey through distant worlds.",
+      "pageCount": "22 p.",
+      "thumbnail": "demo/comic-3.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    },
+    {
+      "id": 2004,
+      "title": "Demo: The Shield",
+      "name": "Demo: The Shield",
+      "description": "A demonstration story about protecting a community.",
+      "pageCount": "23 p.",
+      "thumbnail": "demo/comic-4.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    },
+    {
+      "id": 2005,
+      "title": "Demo: Hidden Signal",
+      "name": "Demo: Hidden Signal",
+      "description": "A sample mystery involving strategy and investigation.",
+      "pageCount": "24 p.",
+      "thumbnail": "demo/comic-5.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    },
+    {
+      "id": 2006,
+      "title": "Demo: Unexpected Strength",
+      "name": "Demo: Unexpected Strength",
+      "description": "A demonstration of a character facing a difficult choice.",
+      "pageCount": "25 p.",
+      "thumbnail": "demo/comic-6.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    },
+    {
+      "id": 2007,
+      "title": "Demo: Beyond the Door",
+      "name": "Demo: Beyond the Door",
+      "description": "An illustrative tale about strange worlds.",
+      "pageCount": "26 p.",
+      "thumbnail": "demo/comic-7.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    },
+    {
+      "id": 2008,
+      "title": "Demo: Guardians of Tomorrow",
+      "name": "Demo: Guardians of Tomorrow",
+      "description": "A fictional sample story about responsibility and innovation.",
+      "pageCount": "27 p.",
+      "thumbnail": "demo/comic-8.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    },
+    {
+      "id": 2009,
+      "title": "Demo: Small but Mighty",
+      "name": "Demo: Small but Mighty",
+      "description": "A sample issue centered on creative problem-solving.",
+      "pageCount": "28 p.",
+      "thumbnail": "demo/comic-9.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    },
+    {
+      "id": 2010,
+      "title": "Demo: New Perspectives",
+      "name": "Demo: New Perspectives",
+      "description": "A demonstration issue about understanding others.",
+      "pageCount": "29 p.",
+      "thumbnail": "demo/comic-10.svg",
+      "language": "en-us",
+      "price": "Demo only"
+    }
+  ]
+}
