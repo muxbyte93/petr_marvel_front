@@ -69,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
 # petr_marvel_front
+
+## API configuration
+
+Copy .env.example to .env.local, set your own Marvel public API key, then start or rebuild the app. A Create React App REACT_APP_ variable is included in the browser bundle: only a public, domain-restricted API key belongs here. Never put a private API key or signing secret into the frontend. Revoke or rotate any previously exposed active credentials with their provider. If no key is configured, the application reports an error without contacting the API.
